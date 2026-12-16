@@ -1,0 +1,16 @@
+# dependencies
+node_modules/
+
+# local workbench / memory
+.workbuddy/
+
+# recording outputs & temp QA frames (large)
+tools/film/out/
+tools/film/*
+!tools/film/*.js
+!tools/film/*.css
+!tools/film/*.py
+tools/bench/
+
+# logs
+*.log

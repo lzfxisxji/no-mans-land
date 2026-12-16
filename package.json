@@ -1,0 +1,23 @@
+{
+  "name": "no-mans-land",
+  "version": "1.0.0",
+  "description": "无人之境 · NO MAN'S LAND — open-world off-road exploration game in the browser",
+  "main": "index.js",
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --format=iife --target=es2020 --outfile=dist/game.js --loader:.woff2=file",
+    "dev": "esbuild src/main.js --bundle --format=iife --target=es2020 --outfile=dist/game.js --sourcemap --watch",
+    "serve": "python -m http.server 8123"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@fontsource/barlow-condensed": "^5.3.1",
+    "@fontsource/jetbrains-mono": "^5.3.1",
+    "@fontsource/oswald": "^5.3.0",
+    "esbuild": "^0.24.0",
+    "puppeteer-core": "^23.10.4",
+    "three": "^0.170.0"
+  },
+  "type": "module"
+}
