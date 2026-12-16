@@ -12,5 +12,8 @@ tools/film/*
 !tools/film/*.py
 tools/bench/
 
+# live-site smoke check screenshots
+tools/pages_check/
+
 # logs
 *.log
