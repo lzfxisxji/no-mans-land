@@ -17,3 +17,6 @@ tools/pages_check/
 
 # logs
 *.log
+
+# bilibili cut: raw recordings, QA frames, audio masters (large)
+tools/bili/

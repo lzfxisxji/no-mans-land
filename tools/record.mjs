@@ -69,7 +69,7 @@ console.log('GL:', glInfo);
 
 await page.addStyleTag({ content: fs.readFileSync('tools/film/film.css', 'utf8') });
 await page.addScriptTag({ content: fs.readFileSync('tools/film/film.js', 'utf8') });
-await page.addScriptTag({ content: fs.readFileSync('tools/film/timeline.js', 'utf8') });
+await page.addScriptTag({ content: fs.readFileSync(args.timeline || 'tools/film/timeline.js', 'utf8') });
 if (args.scout) await ev(() => { FILM.define(window.SCOUT); return true; });
 const total = await ev(() => { FILM.fps = 0; return FILM.totalDur(); });
 console.log('timeline shots:', await ev(() => FILM.timeline.length), 'total dur', total.toFixed(2), 's');
